@@ -1,0 +1,13 @@
+# Street Interview Script – Deep Fake Project
+
+Interviewer: Hi! Can I ask you a quick question about online videos?  
+Participant: Uh, sure, I guess.  
+
+Interviewer: How do you usually tell if a video or content online is real or AI-generated?  
+Participant: Well, um, I usually look at facial expressions and voice tone. Sometimes it feels a little too perfect, you know?  
+
+Interviewer: Interesting. Anything else you notice?  
+Participant: Yeah, timing and reactions. If it’s too fast or rehearsed, I get suspicious. Also, I’ve heard about AI-generated videos, so that kinda makes me question stuff more.  
+
+Interviewer: Thanks! That’s really helpful.  
+Participant: No problem!
