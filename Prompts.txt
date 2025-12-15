@@ -1,0 +1,11 @@
+# AI Prompt – Street Interview Style
+
+A casual, handheld street interview filmed outdoors on a college campus. 
+The interviewer, a student, asks a passerby about how people can tell whether online content or videos are real or AI-generated. 
+The participant responds casually and spontaneously, mentioning facial expressions, voice tone, and timing. Responses include slight hesitations, filler words like “um,” “you know,” and “I guess,” making it sound natural and unscripted. 
+The participant gestures subtly, occasionally looks away, and maintains realistic lip-sync. Background includes light footsteps, distant chatter, and passing cars. Tone is conversational, curious, and informal. Video length: 30 seconds.
+
+Extra Prompts:
+- Keep framing handheld and slightly imperfect for realism.  
+- Focus on conversational pauses and casual tone, not polished acting.  
+- Add subtle ambient sound of campus street or urban environment.
